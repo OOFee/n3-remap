@@ -1,6 +1,6 @@
 {
-  "versionCode": 19,
-  "versionName": "2.8",
-  "apk": "https://github.com/OOFee/n3-remap/releases/download/v19/talk-shutter.apk",
-  "notes": "Name now starts with 'Me - '"
+  "versionCode": 20,
+  "versionName": "2.9",
+  "apk": "https://github.com/OOFee/n3-remap/releases/download/v20/talk-shutter.apk",
+  "notes": "Find My Device section in Settings (ring + last-seen map together). Name back to plain."
 }
