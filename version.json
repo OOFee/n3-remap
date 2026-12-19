@@ -1,6 +1,6 @@
 {
-  "versionCode": 17,
-  "versionName": "2.6",
-  "apk": "https://github.com/OOFee/n3-remap/releases/download/v17/talk-shutter.apk",
-  "notes": "App name now starts with a dot so our apps are easy to spot"
+  "versionCode": 18,
+  "versionName": "2.7",
+  "apk": "https://github.com/OOFee/n3-remap/releases/download/v18/talk-shutter.apk",
+  "notes": "Update check now works on mobile data"
 }
